@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment | Champion Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="payment-body">
+  <main class="payment-container">
+    <a class="back-link" href="index.html">← Back to Store</a>
+    <h1>Secure Payment</h1>
+    <p class="subtitle">Complete your order safely with encrypted checkout.</p>
+
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      <div id="checkout-items"></div>
+      <p>Total payable: <strong id="checkout-total">₹0</strong></p>
+    </div>
+
+    <form class="payment-form" id="payment-form">
+      <div class="field-group"><label for="fullName">Full Name</label><input type="text" id="fullName" name="fullName" required /></div>
+      <div class="field-group"><label for="email">Email Address</label><input type="email" id="email" name="email" required /></div>
+      <div class="field-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required /></div>
+      <div class="field-group"><label for="address">Delivery Address</label><textarea id="address" name="address" rows="3" required></textarea></div>
+      <div class="field-group">
+        <label for="paymentMethod">Payment Method</label>
+        <select id="paymentMethod" name="paymentMethod" required>
+          <option value="">Select method</option>
+          <option value="UPI">UPI</option>
+          <option value="Card">Credit/Debit Card</option>
+          <option value="Net Banking">Net Banking</option>
+          <option value="Wallet">Wallet</option>
+          <option value="COD">Cash on Delivery</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn btn-primary full-width">Pay Now</button>
+      <p id="payment-message" class="payment-message" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

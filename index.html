@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Champion Sports Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar">
+      <div class="brand">Champion Sports Hub</div>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="payment.html">Payment</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <p class="tagline">Play Hard. Shop Smart.</p>
+      <h1>Your One-Stop Sports Store for Every Champion</h1>
+      <p>Explore premium gear for Cricket, Football, Badminton, Hockey, and Carrom with flexible delivery and secure checkout.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">Shop Now</a>
+        <a class="btn btn-outline" href="payment.html">Go to Payment</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="products">
+      <div class="section-head">
+        <h2>Top Products</h2>
+        <button class="btn btn-outline" id="clear-cart" type="button">Clear Cart</button>
+      </div>
+      <div class="card-grid" id="product-grid"></div>
+    </section>
+
+    <section class="section featured" id="featured">
+      <h2>Featured Combos</h2>
+      <div class="combo-grid">
+        <div class="combo"><h3>Cricket Pro Kit</h3><p>Bat + gloves + pads + helmet + bag</p><span>₹8,499</span></div>
+        <div class="combo"><h3>Football Training Pack</h3><p>Match ball + jersey + cone set + shin guards</p><span>₹3,299</span></div>
+        <div class="combo"><h3>Badminton Duo Set</h3><p>2 rackets + 6 shuttlecocks + premium bag</p><span>₹2,199</span></div>
+      </div>
+    </section>
+
+    <section class="section why-us" id="why-us">
+      <h2>Why Customers Love Us</h2>
+      <ul>
+        <li>Fast shipping across India with live tracking.</li>
+        <li>Easy return policy and flexible exchange options.</li>
+        <li>Secure payment options: UPI, cards, net banking, wallets.</li>
+        <li>Bulk order support for clubs, academies, and schools.</li>
+      </ul>
+    </section>
+
+    <section class="section cart-box" id="cart-section">
+      <h2>Your Cart</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <p class="cart-total">Total: <strong id="cart-total">₹0</strong></p>
+      <a class="btn btn-primary" href="payment.html">Checkout</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Champion Sports Hub. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
